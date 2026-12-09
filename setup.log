@@ -1,0 +1,11 @@
+==================== 03/12/2026 20:47:07,62 ==================== 
+[20:47:07,63] STEP: 1/6  Verification du fichier cyberd4ta.py 
+[20:47:07,64] OK: cyberd4ta.py trouve. 
+[20:47:07,64] STEP: 2/6  Recherche de Python 3... 
+[20:47:07,92] OK: Python detecte : Python 3.14.10  (py -3) 
+[20:47:07,92] Python exe: py -3 
+[20:47:07,97] OK: Version compatible (Python 3.8+). 
+[20:47:07,97] STEP: 3/6  Verification de pip... 
+[20:47:08,48] OK: pip disponible. 
+[20:47:08,48] STEP: 4/6  Mise a jour de pip... 
+^C
